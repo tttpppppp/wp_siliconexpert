@@ -1,0 +1,65 @@
+/*
+Theme Name: Trần Tiến Phúc Theme
+Theme URI: https://example.com/
+Author: Trần Tiến Phúc
+Author URI: https://example.com/
+Description: Đây là theme WordPress của Trần Tiến Phúc, dựa trên Twenty Twenty-Two, tối ưu cho ACF block và Tailwind CSS.
+Requires at least: 5.9
+Tested up to: 6.9
+Requires PHP: 5.6
+Version: 1.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: trtan-tien-phuc
+Tags: one-column, custom-colors, custom-menu, custom-logo, editor-style, featured-images, full-site-editing, block-patterns, rtl-language-support, sticky-post, threaded-comments, style-variations, wide-blocks, block-styles, accessibility-ready, blog, portfolio, news
+*/
+/* Custom colors thủ công */
+.bg-primary {
+  background-color: #1c3664;
+}
+.text-primary {
+  color: #1c3664;
+}
+.border-primary {
+  border-color: #1c3664;
+}
+.fill-primary {
+  fill: #1c3664;
+}
+
+.bg-secondary {
+  background-color: #fcc937;
+}
+.text-secondary {
+  color: #fcc937;
+}
+.border-secondary {
+  border-color: #fcc937;
+}
+
+.bg-darkBlue {
+  background-color: #11213f;
+}
+.text-darkBlue {
+  color: #11213f;
+}
+
+.bg-darkNavy {
+  background-color: #1c3664;
+}
+.text-darkNavy {
+  color: #1c3664;
+}
+
+/* Nếu cần hover */
+.hover\:bg-primary:hover {
+  background-color: #1c3664;
+}
+.hover\:text-primary:hover {
+  color: #1c3664;
+}
+/* Thêm các hover khác tương tự nếu cần */
+
+.editor-styles-wrapper .acf-block-preview {
+  max-width: 100% !important;
+}
